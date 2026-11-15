@@ -20,37 +20,37 @@ Linuxコマンド、ログ、ネットワーク、セキュリティ調査を、
 
 ログを読むところから、コマンド操作、通信の読解、SOCの判断、脅威ハンティングへ。既存の6教材をBLUEシリーズとしてまとめています。
 
-### SOCroom-easy — はじめてのログとSOC業務
+### 1. SOCroom-easy — はじめてのログとSOC業務
 
 初級・中級・上級の**63問**で、時刻・アカウント・処理結果を読み取り、検索・資料の照合・短い報告を練習します。Linuxの知識がなくても始められます。日本語・英語対応。
 
 [教材を開く](https://retiacole.github.io/socroom-easy/) · [説明・ソース](https://github.com/retiacole/socroom-easy)
 
-### Linuxroom — 調査に使うコマンドの基礎
+### 2. Linuxroom — 調査に使うコマンドの基礎
 
 ファイルの移動・閲覧から、検索・集計・パイプまで、**3段階121課題・49コマンド**を練習します。ひとつずつ操作をつなぎ、途中の結果を見ながら理解できます。日本語・英語対応。
 
 [教材を開く](https://retiacole.github.io/linuxroom/) · [説明・ソース](https://github.com/retiacole/linuxroom)
 
-### Logroom — コマンドでログを調べる
+### 3. Logroom — コマンドでログを調べる
 
 認証・Web・DNSなどのログを検索・集計・照合します。**本編10ケース・104問、準備4問、根拠付きの出口演習2本**を収録。61コマンドを使い、証拠から何が起きたのかを考えます。日本語・英語・タイ語対応。
 
 [教材を開く](https://retiacole.github.io/logroom/) · [説明・ソース](https://github.com/retiacole/logroom)
 
-### pcaproom-easy — パケットから通信を読む
+### 4. pcaproom-easy — パケットから通信を読む
 
 Wireshark風の画面で、DNS・TCP・HTTPなどのプロトコルと通信の流れを確認します。**54演習・101設問**を通じて、パケットのどこに根拠があるかを確かめます。日本語・英語対応。
 
 [教材を開く](https://retiacole.github.io/pcaproom-easy/) · [説明・ソース](https://github.com/retiacole/pcaproom-easy)
 
-### SOCroom — 調査・判断・対応・報告
+### 5. SOCroom — 調査・判断・対応・報告
 
 操作チュートリアル、端末隔離の実行確認まで進む**ガイド付き実務演習6件、難易度別15件**を収録。ログ・資料・照会を組み合わせて状況を判断します。時間制限なし・2件並行の練習も選べます。日本語・英語対応。
 
 [教材を開く](https://retiacole.github.io/socroom/) · [説明・ソース](https://github.com/retiacole/socroom)
 
-### ThreatHunting-room — 仮説から始める調査
+### 6. ThreatHunting-room — 仮説から始める調査
 
 **本編38問、操作チュートリアル、任意の卒業演習**で、証拠・反証・観測の限界を確かめます。分かったことを整理し、次の調査計画や改善へつなげます。日本語・英語対応。
 

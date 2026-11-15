@@ -20,37 +20,37 @@ Step-by-step practice with Linux commands, logs, networks, and security investig
 
 Start with reading logs, then explore commands, network traffic, SOC decisions, and threat hunting. These six existing tools form the BLUE series.
 
-### SOCroom-easy — Your first logs and SOC tasks
+### 1. SOCroom-easy — Your first logs and SOC tasks
 
 Practice reading timestamps, accounts, and outcomes, then searching, cross-checking reference material, and writing a short report. **63 challenges** across beginner, intermediate, and advanced levels. No Linux knowledge required. Japanese and English.
 
 [Open the course](https://retiacole.github.io/socroom-easy/) · [About and source](https://github.com/retiacole/socroom-easy)
 
-### Linuxroom — Commands for investigations
+### 2. Linuxroom — Commands for investigations
 
 Explore file navigation, reading, searching, aggregation, and pipelines through **121 lessons across 3 levels, covering 49 commands**. Connect operations one at a time and inspect the intermediate results. Japanese and English.
 
 [Open the course](https://retiacole.github.io/linuxroom/) · [About and source](https://github.com/retiacole/linuxroom)
 
-### Logroom — Investigate logs with commands
+### 3. Logroom — Investigate logs with commands
 
 Search, aggregate, and correlate authentication, web, DNS, and other logs. **10 core cases with 104 questions, 4 preparation questions, and 2 evidence-based exit exercises**, using 61 commands. Work out what happened from the evidence. Japanese, English, and Thai.
 
 [Open the course](https://retiacole.github.io/logroom/) · [About and source](https://github.com/retiacole/logroom)
 
-### pcaproom-easy — Read network traffic
+### 4. pcaproom-easy — Read network traffic
 
 Inspect DNS, TCP, HTTP, and other protocols in a Wireshark-style interface. **54 lessons and 101 questions** help you locate evidence in packets and follow the flow of communication. Japanese and English.
 
 [Open the course](https://retiacole.github.io/pcaproom-easy/) · [About and source](https://github.com/retiacole/pcaproom-easy)
 
-### SOCroom — Investigate, decide, respond, and report
+### 5. SOCroom — Investigate, decide, respond, and report
 
 An interface tutorial, **6 guided cases including endpoint isolation and result verification, and 15 cases across 3 difficulty levels**. Combine logs, reference material, and inquiries to support your decisions. Optional untimed and two-case practice modes. Japanese and English.
 
 [Open the course](https://retiacole.github.io/socroom/) · [About and source](https://github.com/retiacole/socroom)
 
-### ThreatHunting-room — Start with a hypothesis
+### 6. ThreatHunting-room — Start with a hypothesis
 
 **38 core lessons, an interface tutorial, and an optional independent capstone**. Evaluate evidence, counter-evidence, and visibility gaps. Explain what you found and plan the next investigation or improvement. Japanese and English.
 
