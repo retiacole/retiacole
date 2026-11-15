@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
+  <title id="title">RED SERIES — 弱点の発見・検証・報告</title>
+  <desc id="desc">roomシリーズのRED教材。Discovery, validation and reporting.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#481f28"/><stop offset="1" stop-color="#241820"/></linearGradient>
+    <linearGradient id="accent" x2="1"><stop stop-color="#fb8279"/><stop offset="1" stop-color="#dc3b45"/></linearGradient>
+  </defs>
+  <rect width="960" height="220" rx="18" fill="url(#background)"/>
+  <rect width="8" height="184" x="0" y="18" rx="4" fill="url(#accent)"/>
+  <g fill="none" stroke="#fb8279" stroke-width="1" opacity=".16">
+    <path d="M690 0v220M770 0v220M850 0v220M930 0v220M650 30h310M650 110h310M650 190h310"/>
+    <circle cx="817" cy="110" r="83"/><circle cx="817" cy="110" r="61"/>
+  </g>
+  <circle cx="808" cy="100" r="35" fill="#5b2c34" stroke="#fda4a0" stroke-width="3"/>
+  <path d="M834 127l26 28" fill="none" stroke="#fecdc9" stroke-linecap="round" stroke-width="8"/>
+  <path d="M790 101l12 12 23-26" fill="none" stroke="#fecdc9" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <text x="44" y="38" fill="#fecdc9" font-family="system-ui, sans-serif" font-size="17" font-weight="600" letter-spacing="3">ROOM SERIES</text>
+  <text x="42" y="108" fill="#ffffff" font-family="system-ui, sans-serif" font-size="64" font-weight="750" letter-spacing="1">RED SERIES</text>
+  <text x="44" y="153" fill="#ffe4e1" font-family="system-ui, 'Noto Sans JP', sans-serif" font-size="25" font-weight="600">弱点の発見・検証・報告</text>
+  <text x="44" y="187" fill="#fecdc9" font-family="system-ui, sans-serif" font-size="20">Discovery · Validation · Reporting</text>
+</svg>

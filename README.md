@@ -1,87 +1,137 @@
 <p align="center">
-  <img src="assets/room-series-banner-six.png" width="960" alt="船に乗るroomシリーズの6人のキャラクター / The six room-series characters aboard a sailing ship">
+  <img src="assets/room-series-banner-six.png" width="960" alt="船に乗るroomシリーズの6人のキャラクター">
 </p>
 
-# ブラウザからはじめる、セキュリティの基礎
+# roomシリーズ
 
-# Learn cybersecurity fundamentals in your browser.
+**ブラウザからはじめる、セキュリティの基礎。**
 
+日本語 · [English](README.en.md) ｜ [BLUE：守るために学ぶ](#blue-series) · [RED：弱点を確かめる](#red-series) · [オフラインで使う](#offline)
 
-## 日本語 (ENGLISH FOLLOWS)
+Linuxコマンド、ログ、ネットワーク、セキュリティ調査を、ひとつずつ試せる自習教材です。ソフトウェアのインストールが難しい職場でも使えるよう、ブラウザだけで動作し、HTMLを保存すればオフラインで演習できます。
 
-セキュリティをこれから学ぶ人に向けて、ブラウザだけで基礎を練習できる教材を作っています。ソフトウェアのインストールや外部サービスへの接続が難しい社内ネットワークなど、制限の多い環境でも学び始められるように、Linuxコマンド、ログ分析、パケットの読解、SOCの調査手順を、一つずつ試せる形にしています。教材のHTMLファイルをあらかじめ入手すれば、JavaScriptを実行できるブラウザで、演習をオフラインで進められます。
+**BLUE**では守るための基礎・検知・調査を、**RED**では攻撃手法を通じた弱点の検証・影響の確認・報告を学びます。どちらも、観察した事実を根拠にして考えることを大切にしています。
 
-Linuxコマンドや調査画面は、基礎を理解するための学習用シミュレーターとして再現しています。実際のOSや各種ツールを完全に再現したものではなく、使えるコマンド、オプション、表示結果、細かな挙動などは、実物と100%同じではありません。まずは操作や考え方に慣れ、実際の環境で学ぶための足がかりとして使ってもらえる教材を目指しています。
+<a name="blue-series"></a>
+
+## BLUE SERIES — 守るための基礎・検知・調査
+
+<img src="assets/blue-series.svg" width="960" alt="BLUE SERIES：守るための基礎・検知・調査">
+
+ログを読むところから、コマンド操作、通信の読解、SOCの判断、脅威ハンティングへ。既存の6教材をBLUEシリーズとしてまとめています。
+
+### SOCroom-easy — はじめてのログとSOC業務
+
+初級・中級・上級の**63問**で、時刻・アカウント・処理結果を読み取り、検索・資料の照合・短い報告を練習します。Linuxの知識がなくても始められます。日本語・英語対応。
+
+[教材を開く](https://retiacole.github.io/socroom-easy/) · [説明・ソース](https://github.com/retiacole/socroom-easy)
+
+### Linuxroom — 調査に使うコマンドの基礎
+
+ファイルの移動・閲覧から、検索・集計・パイプまで、**3段階121課題・49コマンド**を練習します。ひとつずつ操作をつなぎ、途中の結果を見ながら理解できます。日本語・英語対応。
+
+[教材を開く](https://retiacole.github.io/linuxroom/) · [説明・ソース](https://github.com/retiacole/linuxroom)
+
+### Logroom — コマンドでログを調べる
+
+認証・Web・DNSなどのログを検索・集計・照合します。**本編10ケース・104問、準備4問、根拠付きの出口演習2本**を収録。61コマンドを使い、証拠から何が起きたのかを考えます。日本語・英語・タイ語対応。
+
+[教材を開く](https://retiacole.github.io/logroom/) · [説明・ソース](https://github.com/retiacole/logroom)
+
+### pcaproom-easy — パケットから通信を読む
+
+Wireshark風の画面で、DNS・TCP・HTTPなどのプロトコルと通信の流れを確認します。**54演習・101設問**を通じて、パケットのどこに根拠があるかを確かめます。日本語・英語対応。
+
+[教材を開く](https://retiacole.github.io/pcaproom-easy/) · [説明・ソース](https://github.com/retiacole/pcaproom-easy)
+
+### SOCroom — 調査・判断・対応・報告
+
+操作チュートリアル、端末隔離の実行確認まで進む**ガイド付き実務演習6件、難易度別15件**を収録。ログ・資料・照会を組み合わせて状況を判断します。時間制限なし・2件並行の練習も選べます。日本語・英語対応。
+
+[教材を開く](https://retiacole.github.io/socroom/) · [説明・ソース](https://github.com/retiacole/socroom)
+
+### ThreatHunting-room — 仮説から始める調査
+
+**本編38問、操作チュートリアル、任意の卒業演習**で、証拠・反証・観測の限界を確かめます。分かったことを整理し、次の調査計画や改善へつなげます。日本語・英語対応。
+
+[教材を開く](https://retiacole.github.io/threathunting-room/) · [説明・ソース](https://github.com/retiacole/threathunting-room)
 
 ### おすすめの学習順
 
-どこから始めるか迷ったら、まずはSOCroom-easyの初級で、ログから時刻やアカウント、処理結果を読み取ってみましょう。Linuxの知識は必要ありません。その後、Linuxroomで検索・集計のためのコマンド操作を学び、より詳しいログ分析や通信の読解、調査と報告へ進みます。
+迷ったら、**SOCroom-easy初級 → Linuxroom初級 → SOCroom-easy中級・上級 → Logroom → pcaproom-easy → SOCroom → ThreatHunting-room**の順で進められます。
 
-**SOCroom-easy初級 → Linuxroom初級 → SOCroom-easy中級・上級 → Logroom → pcaproom-easy → SOCroom → ThreatHunting-room**
+<details>
+<summary>各段階で練習することを見る</summary>
 
-1. **[SOCroom-easy 初級](https://retiacole.github.io/socroom-easy/) — まずログを読む体験から。** 画面上で時刻・アカウント・処理結果などを読み取り、検索や資料の照合、短い報告を練習します。Linuxコマンドを知らなくても始められます。
-2. **[Linuxroom 初級](https://retiacole.github.io/linuxroom/) — コマンド操作に慣れる。** ログから何を読み取るかを体験した後で、ファイルの移動・閲覧・検索・集計を練習します。応用編・発展編には、ほかの教材を進めながら戻ってきても大丈夫です。
-3. **[SOCroom-easy 中級・上級](https://retiacole.github.io/socroom-easy/) — ログの読解と調査を深める。** 初級で学んだ読み方を土台に、より複雑なログや調査課題に取り組みます。
-4. **[Logroom](https://retiacole.github.io/logroom/) — コマンドでログを調べる。** 学んだ操作を使ってログを検索・集計・照合し、何が起きたのかを証拠から考えます。
-5. **[pcaproom-easy](https://retiacole.github.io/pcaproom-easy/) — 通信の中身を読む。** パケットの見方と基本的なプロトコルを学び、DNS・TCP・HTTPなどの通信の流れを確かめます。
-6. **[SOCroom](https://retiacole.github.io/socroom/) — 調査から判断・報告までつなげる。** 「操作チュートリアル」→「ガイド付き実務演習」→難易度「低」の順に、ログ・資料・担当者への照会を組み合わせた調査に挑戦します。
-7. **[ThreatHunting-room](https://retiacole.github.io/threathunting-room/) — 仮説から調査を始める。** 不審な活動の仮説を立て、通常業務や反証と比較しながらログを調べます。分かったことと観測の限界を整理し、次のハントや改善へつなげます。
+1. **SOCroom-easy初級**：画面上のログを読み、時刻・アカウント・処理結果に慣れる。
+2. **Linuxroom初級**：ファイルの移動・閲覧・検索・集計の操作を練習する。
+3. **SOCroom-easy中級・上級**：より複雑なログと調査課題に取り組む。
+4. **Logroom**：コマンドでログを検索・集計・照合し、証拠から出来事を考える。
+5. **pcaproom-easy**：パケットの詳細と、DNS・TCP・HTTPの通信の流れを読む。
+6. **SOCroom**：操作チュートリアル → ガイド付き実務演習 → 難易度「低」の順に、調査・判断・報告をつなげる。
+7. **ThreatHunting-room**：仮説をログや反証と比較し、次のハントや改善を計画する。
 
-卒業後の別room案内は「次のおすすめ」として表示します。同じroomの続きや復習を選んでも構いません。各教材・各段階を全問クリアしてから次へ進む必要はありません。Linux操作に慣れている方はLinuxroom初級を省略でき、ネットワークに興味がある方はpcaproom-easyから始めても大丈夫です。Logroomとpcaproom-easyは順番を入れ替えたり、並行して進めたりできます。分からない操作や用語が出てきたら、前の教材やヒントに戻りながら進めてください。
+</details>
 
-## English
+全問クリアしてから次へ進む必要はありません。Linux操作に慣れていれば初級を省略でき、ネットワークに興味があればpcaproom-easyから始めても大丈夫です。Logroomとpcaproom-easyは順番を入れ替えたり、並行して進めたりできます。
 
-I build browser-based learning tools for people getting started in cybersecurity. The aim is to make the basics accessible even in restricted environments, such as corporate networks where installing software or connecting to external services can be difficult. These tools offer step-by-step practice with Linux commands, log analysis, packet reading, and SOC investigations. Once you have obtained the HTML files, you can complete the exercises offline in a browser that supports JavaScript.
+### BLUEの関連教材
 
-The Linux commands and investigation interfaces are educational simulations. They do not fully reproduce a real operating system or professional tools: supported commands, options, output, and behavior are not 100% identical to their real-world counterparts. The goal is to help you become comfortable with the basic operations and ways of thinking, as a starting point for learning in a real environment.
+主要6教材に加えて、特定のツールや日常のIT調査を練習できます。
 
-### Suggested learning order
+- **[Wazuhroom](https://retiacole.github.io/wazuhroom/)**：Wazuhを使うSOC業務の基本フロー。操作入門1件と調査6件で、アラート確認から調査・判断・報告まで。 [説明・ソース](https://github.com/retiacole/wazuhroom)
+- **[WindowsCLIroom](https://retiacole.github.io/windowsCLIroom/)**：WindowsコマンドによるITトラブルシューティング。5コース・56レッスンで、ファイル・PC・ネットワーク・AD環境の確認から復旧まで。 [説明・ソース](https://github.com/retiacole/windowsCLIroom)
+- **[PowerShellroom](https://retiacole.github.io/powershellroom/)**：PowerShellのオブジェクトとパイプライン。5コース・50レッスンで、CSV/JSON・プロセス・サービス・DNS/TCP/HTTPの確認と報告を練習。 [説明・ソース](https://github.com/retiacole/powershellroom)
 
-If you are unsure where to begin, start with the beginner lessons in SOCroom-easy and practice reading timestamps, accounts, and outcomes in logs. No Linux knowledge is required. Then use Linuxroom to learn commands for searching and summarizing data before moving on to deeper log analysis, network traffic, investigations, and reporting.
+3教材とも日本語・英語、オフラインに対応しています。
 
-**SOCroom-easy (beginner) → Linuxroom (beginner) → SOCroom-easy (intermediate and advanced) → Logroom → pcaproom-easy → SOCroom → ThreatHunting-room**
+### BLUEシリーズのパンフレット
 
-1. **[SOCroom-easy: beginner](https://retiacole.github.io/socroom-easy/) — Start by reading logs.** Read timestamps, accounts, and outcomes on screen, then practice searching, cross-checking reference material, and writing a short report. You can begin without knowing Linux commands.
-2. **[Linuxroom: beginner](https://retiacole.github.io/linuxroom/) — Get comfortable with commands.** Once you have tried reading logs, practice navigating files, reading, searching, and summarizing data. You can return to the applied and advanced lessons while working through the other tools.
-3. **[SOCroom-easy: intermediate and advanced](https://retiacole.github.io/socroom-easy/) — Develop your log-reading and investigation skills.** Build on the beginner lessons with more complex logs and investigation exercises.
-4. **[Logroom](https://retiacole.github.io/logroom/) — Investigate logs with commands.** Use those skills to search, aggregate, and correlate records, and work out what happened from the evidence.
-5. **[pcaproom-easy](https://retiacole.github.io/pcaproom-easy/) — Read network traffic.** Learn how to inspect packets and basic protocols, then follow exchanges involving DNS, TCP, and HTTP.
-6. **[SOCroom](https://retiacole.github.io/socroom/) — Connect investigation, judgment, and reporting.** Start with the interface tutorial, continue with the guided cases, then try the low-difficulty cases. Combine logs, reference material, and inquiries to relevant staff to support your conclusions.
-7. **[ThreatHunting-room](https://retiacole.github.io/threathunting-room/) — Start an investigation from a hypothesis.** Test ideas about suspicious activity against logs, normal business explanations, and counter-evidence. Explain findings and visibility limits, then plan the next hunt or improvement.
+主要6教材・おすすめの学習順・オフラインでの始め方を、URLとQRコード付きのA4・2ページにまとめています。REDシリーズは掲載していません。各教材の最新内容は、それぞれのREADMEをご覧ください。
 
-After graduation, other rooms are offered as optional recommendations. You can continue or review in the same room. You do not need to finish every exercise or level before moving on. If you already know basic Linux commands, you can skip the beginner lessons in Linuxroom; if networking interests you most, start with pcaproom-easy. Logroom and pcaproom-easy can be taken in either order or alongside each other. Revisit earlier lessons and use the hints whenever you encounter an unfamiliar operation or term.
+[日本語版PDF](brochures/logroom-series-brochure-ja.pdf?raw=true) · [English PDF](brochures/logroom-series-brochure-en.pdf?raw=true)
 
-## セキュリティ学習教材 / Security learning tools
+<a name="red-series"></a>
 
-| Repository | 日本語 | English |
-| --- | --- | --- |
-| [linuxroom](https://github.com/retiacole/linuxroom) | Linuxコマンド入門。基本操作から検索・集計・パイプまで、3段階121課題・49コマンドを練習。日本語・英語対応。<br>[すぐにやってみる](https://retiacole.github.io/linuxroom/) | Learn Linux commands, from file navigation to searching, aggregation, and pipelines. 121 lessons across 3 levels, covering 49 commands. Japanese and English.<br>[Play Now](https://retiacole.github.io/linuxroom/) |
-| [socroom-easy](https://github.com/retiacole/socroom-easy) | SOC業務の入門教材。初級・中級・上級の63問で、ログの読み方と調査操作を練習。日本語・英語対応。<br>[すぐにやってみる](https://retiacole.github.io/socroom-easy/) | An introduction to SOC work, with 63 beginner-to-advanced challenges in reading logs and performing investigations. Japanese and English.<br>[Play Now](https://retiacole.github.io/socroom-easy/) |
-| [logroom](https://github.com/retiacole/logroom) | Linux風のコマンドでログを調べる演習。本編10ケース・104問に、準備4問と根拠付きの出口演習2本を追加。61コマンドで調査。日本語・英語・タイ語対応。<br>[すぐにやってみる](https://retiacole.github.io/logroom/) | Investigate logs with Linux-style commands. Explore 10 core cases and 104 questions, plus 4 preparation questions and 2 evidence-based exit exercises, using 61 commands. Japanese, English, and Thai.<br>[Play Now](https://retiacole.github.io/logroom/) |
-| [pcaproom-easy](https://github.com/retiacole/pcaproom-easy) | Wireshark風の画面で学ぶパケット読解。54演習・101設問を通じて、プロトコルと通信の流れを確認。日本語・英語対応。<br>[すぐにやってみる](https://retiacole.github.io/pcaproom-easy/) | Read packets in a Wireshark-style interface. Explore protocols and traffic flows through 54 lessons and 101 questions. Japanese and English.<br>[Play Now](https://retiacole.github.io/pcaproom-easy/) |
-| [socroom](https://github.com/retiacole/socroom) | SOCアナリストの調査を体験。操作チュートリアル、端末隔離の実行確認まで進むガイド付き実務演習6件、難易度別15件を収録。時間制限なし・2件並行の練習も選択可能。<br>[すぐにやってみる](https://retiacole.github.io/socroom/) | Practice SOC analyst investigations with an interface tutorial, 6 guided cases including endpoint isolation and result verification, and 15 cases across 3 difficulty levels. Optional untimed and two-case practice modes.<br>[Play Now](https://retiacole.github.io/socroom/) |
-| [threathunting-room](https://github.com/retiacole/threathunting-room) | 仮説から始める脅威ハンティング教材。本編38問と任意の自立調査1件で、証拠・反証・観測不足から次の調査計画まで練習。日本語・英語対応。<br>[すぐにやってみる](https://retiacole.github.io/threathunting-room/) | Practice hypothesis-driven threat hunting across 38 core lessons and an optional independent capstone: assess evidence, counter-evidence, and visibility gaps, then plan the next hunt. Japanese and English.<br>[Play Now](https://retiacole.github.io/threathunting-room/) |
+## RED SERIES — 弱点の発見・検証・報告
 
-オフライン用HTMLの入手方法は、各リポジトリのREADMEをご覧ください。 / See each repository's README for instructions on obtaining the HTML files for offline use.
+<img src="assets/red-series.svg" width="960" alt="RED SERIES：弱点の発見・検証・報告">
 
-## パンフレット / Brochures
+攻撃手法を学び、弱点が成立する条件と、実際に確認できた影響を整理するシリーズです。侵入できたこと、取得できた権限、読み取れたデータを区別し、証拠に基づいて報告します。
 
-6つの教材・おすすめの学習順・オフラインでの始め方を、URL・QRコード付きのA4・2ページにまとめました。
+### 第1弾：pentestroom
 
-Explore all six learning tools, the suggested learning path, and how to get started offline in a two-page A4 brochure with links and QR codes.
+<a href="https://retiacole.github.io/pentestroom/"><img src="assets/pentestroom-banner.png" width="960" alt="pentestroomの紹介：船の右端にいる赤髪の戦士を描いたREDシリーズのバナー"></a>
 
-**[日本語版をダウンロード（PDF）](brochures/logroom-series-brochure-ja.pdf?raw=true) · [Download English brochure (PDF)](brochures/logroom-series-brochure-en.pdf?raw=true)**
+**観察する。確かめる。根拠を残して、伝える。**
 
+初心者が解説を読みながら、ペネトレーションテストの流れを体験する教材です。日本語・英語に対応しています。
 
-## その他のプロジェクト / Other projects
+- **はじめてのPentest**：対象と範囲の確認、ポートスキャン、サービスの調査、PoCの確認、侵入、権限の確認、報告まで。
+- **8つのWeb脆弱性ラボ**：SQLインジェクション、コマンドインジェクション、IDOR、パストラバーサル、ファイルアップロード、認証・本人確認、SSRF、XSS。HTTPリクエストとHTTPレスポンスを観察し、証拠を選び、修正前後を比較します。
+- **実践ミッションと振り返り**：複数の記録をまとめ、結論を支える証拠を選んで報告します。
 
-| Repository | 日本語 | English |
-| --- | --- | --- |
-| [hanabi-simulator](https://github.com/retiacole/hanabi-simulator) | ブラウザで楽しむ3D花火シミュレーター。10種類の花火を、重力・空気抵抗・風・煙とともに観察。<br>[すぐにやってみる](https://retiacole.github.io/hanabi-simulator/) | A browser-based 3D fireworks simulator with 10 patterns, gravity, aerodynamic drag, wind, and smoke.<br>[Play Now](https://retiacole.github.io/hanabi-simulator/) |
-| [wazuhroom](https://github.com/retiacole/wazuhroom) | WazuhをつかったSOC業務の基本フローと操作方法を体験するコンテンツ。操作入門1件と調査6件で、アラート確認から調査・判断・報告まで練習。日本語・英語、オフライン対応。<br>[すぐにやってみる](https://retiacole.github.io/wazuhroom/) | Experience the basic SOC workflow and operations using Wazuh. An interface tutorial and 6 investigations connect alert review, investigation, decisions, and reporting. Japanese / English; works offline.<br>[Play Now](https://retiacole.github.io/wazuhroom/) |
-| [windowsCLIroom](https://github.com/retiacole/windowsCLIroom) | Windowsのコマンドで、日常のITトラブルシューティングを練習する教材。5コース・56レッスンで、ファイル・PC・ネットワーク・職場のAD環境の確認から復旧まで体験。curlによるHTTP応答の確認も収録。日本語・英語、オフライン対応。<br>[すぐにやってみる](https://retiacole.github.io/windowsCLIroom/) | Practice everyday Windows IT troubleshooting with commands. 56 lessons across 5 tracks cover files, PCs, networking, workplace AD environments, and recovery, including HTTP response checks with curl. Japanese / English; works offline.<br>[Play Now](https://retiacole.github.io/windowsCLIroom/) |
-| [powershellroom](https://github.com/retiacole/powershellroom) | PowerShellのオブジェクトとパイプラインを、日常のIT調査で学ぶ教材。5コース・50レッスンで、ファイル・CSV/JSON・プロセス・サービス・DNS/TCP/HTTPの確認と報告を練習。日本語・英語、オフライン対応。<br>[すぐにやってみる](https://retiacole.github.io/powershellroom/) | Learn PowerShell objects and pipelines through everyday IT investigations. 50 lessons across 5 tracks cover files, CSV/JSON, processes, services, and DNS/TCP/HTTP checks and reporting. Japanese / English; works offline.<br>[Play Now](https://retiacole.github.io/powershellroom/) |
+BLUEをすべて終える必要はありません。pentestroom内の操作入門から始められます。キャラクターは紹介ページにだけ登場し、演習画面は職場での自習に使える落ち着いた構成です。
+
+**[紹介ページを見る](https://retiacole.github.io/pentestroom/) · [演習を直接開く](https://retiacole.github.io/pentestroom/pentestroom.html)**
+[説明・ソース・オフライン版](https://github.com/retiacole/pentestroom)
+
+REDの教材は、今後このシリーズに追加していきます。
+
+<a name="offline"></a>
+
+## 職場・オフラインで使うには
+
+1. 各リポジトリのREADMEから、オフライン用HTMLを保存します。
+2. 保存したHTMLを、JavaScriptが利用できるブラウザで開きます。
+3. 進捗の保存・書き出し方法は、各教材の案内を確認してください。
+
+コマンド、HTTP通信、調査画面は、基礎を理解するための学習用シミュレーターです。実際のOSや専門ツールのすべてのコマンド・オプション・挙動を再現するものではありません。
+
+## その他のプロジェクト
+
+[Hanabi simulator](https://retiacole.github.io/hanabi-simulator/) — 10種類の花火を、重力・空気抵抗・風・煙とともに観察できる3D花火シミュレーター。 [説明・ソース](https://github.com/retiacole/hanabi-simulator)
 
 ---
 
-制作にはAI（OpenAI Codex）を活用しています。 / Built with the help of AI (OpenAI Codex).
+制作にはAI（OpenAI Codex）を活用しています。
