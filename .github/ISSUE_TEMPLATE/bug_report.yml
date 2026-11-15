@@ -1,0 +1,53 @@
+name: 不具合報告 / Bug report
+description: 教材の表示や操作の問題 / Report a problem with an exercise or page.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        日本語・英語どちらでもどうぞ。分かる範囲で記入してください。
+        投稿内容と返信は公開されます。個人情報や社内の機密情報は含めないでください。
+
+        Japanese and English are welcome. Fill in what you know.
+        Posts and replies are public. Leave out personal or confidential workplace information.
+  - type: dropdown
+    id: course
+    attributes:
+      label: 対象の教材 / Course
+      options:
+        - シリーズ全体・分からない / General or not sure
+        - SOCroom-easy
+        - Linuxroom
+        - Logroom
+        - pcaproom-easy
+        - SOCroom
+        - ThreatHunting-room
+        - pentestroom
+        - Wazuhroom
+        - WindowsCLIroom
+        - PowerShellroom
+      default: 0
+  - type: input
+    id: lesson
+    attributes:
+      label: 関連するレッスンや画面（任意） / Lesson or screen (optional)
+      description: 名前・番号・URLなど、分かるものだけで大丈夫です。 / A name, number, or URL is enough.
+  - type: textarea
+    id: problem
+    attributes:
+      label: 起きたこと・期待した結果 / What happened and what you expected
+      description: 表示されたメッセージや、進めなくなった場所を教えてください。 / Include any message or where you got stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 問題が起きるまでの操作 / Steps before the problem
+      description: 押したボタンや入力した内容など、覚えている範囲で大丈夫です。 / Describe the buttons or inputs you remember.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 利用環境（任意） / Environment (optional)
+      description: ブラウザ・OS・オンラインか保存したHTMLか。 / Browser, OS, and whether you used the website or a saved HTML file.

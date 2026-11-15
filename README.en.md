@@ -6,7 +6,7 @@
 
 **Learn cybersecurity fundamentals in your browser.**
 
-[日本語](README.md) · English ｜ [BLUE: learn to defend](#blue-series) · [RED: validate weaknesses](#red-series) · [Offline use](#offline)
+[日本語](README.md) · English ｜ [BLUE: learn to defend](#blue-series) · [RED: validate weaknesses](#red-series) · [Offline use](#offline) · [Ask a question or report a problem](#support)
 
 Step-by-step practice with Linux commands, logs, networks, and security investigations. These learning tools run in a browser, including in workplaces where installing software is difficult. Save the HTML files to complete the exercises offline.
 
@@ -127,6 +127,18 @@ More RED learning tools will join this series over time.
 3. Check that course's instructions for saving and exporting your progress.
 
 Commands, HTTP exchanges, and investigation interfaces are educational simulations. They help explain the basics; they do not reproduce every command, option, or behavior of a real operating system or professional tool.
+
+<a name="support"></a>
+
+## Questions, problems, and suggestions
+
+**[Ask a question or report a problem](https://github.com/retiacole/retiacole/issues/new/choose)**
+
+Share anything that was unclear, a problem with an exercise, or an idea for improvement in Japanese or English. Choose "Question or suggestion" or "Bug report" and fill in what you know.
+
+Each course's README also links to its own help form. Use the shared link above for questions about the whole series or if you are unsure where to post.
+
+Posting requires a GitHub account. Posts and replies are public, so leave out personal or confidential workplace information. Replies appear on the issue you submit.
 
 ## Other projects
 
