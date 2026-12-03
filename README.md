@@ -144,6 +144,8 @@ REDの教材は、今後このシリーズに追加していきます。
 
 [Hanabi simulator](https://retiacole.github.io/hanabi-simulator/) — 10種類の花火を、重力・空気抵抗・風・煙とともに観察できる3D花火シミュレーター。 [説明・ソース](https://github.com/retiacole/hanabi-simulator)
 
+[綴 · Markdown Editor](https://github.com/retiacole/markdown-editor) — 日本語・英語を切り替えられるMarkdownエディタ。ライブプレビュー、検索・置換、タブ編集、HTML・PDF書き出しに対応。 [HTMLファイル](https://github.com/retiacole/markdown-editor/blob/main/index.html)
+
 ---
 
 制作にはAI（OpenAI Codex）を活用しています。
